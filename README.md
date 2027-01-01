@@ -49,6 +49,7 @@ I share the billing screenshot and it adds up the amounts. When the shift ends, 
 - It was built for my own shifts, and tested by me.
 - I checked the outputs by hand but didn't publish a score, so I can't give you an accuracy number.
 - The screenshot is sent to an AI provider to be read. That's why I built [ScrubShot](https://github.com/arj10009/scrubshot), which hides personal details on the phone first. It's a separate app for now.
+- The screenshots I used only showed clinical details. Patients' names and other identifying details were never in them.
 - It's not on the App Store. It runs on iPhone through Apple's TestFlight.
 
 ## Built with
